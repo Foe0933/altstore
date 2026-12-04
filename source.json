@@ -278,6 +278,24 @@
 					"downloadURL": "https://www.nutaku.net/games/m-brace/ipa"
 				}
 			]
+		},
+		{
+			"name": "PussyIsland",
+			"bundleIdentifier": "com.bulkagames.pussyisland",
+			"developerName": "",
+			"subtitle": "",
+			"localizedDescription": "",
+			"iconURL": "https://foe0933.github.io/altstore/icons/com.bulkagames.pussyisland-icon.png",
+			"category": "",
+			"versions": [
+				{
+					"version": "4.0.3",
+					"buildVersion": "52",
+					"date": "2026-12-03",
+					"size": 244849586,
+					"downloadURL": "https://www.nutaku.net/games/pussy-island/ipa"
+				}
+			]
 		}
 	]
 }

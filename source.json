@@ -332,6 +332,24 @@
 					"downloadURL": "https://www.nutaku.net/games/mafia-queens/ipa"
 				}
 			]
+		},
+		{
+			"name": "Lust Frontiers",
+			"bundleIdentifier": "com.lustfrontiers",
+			"developerName": "",
+			"subtitle": "",
+			"localizedDescription": "",
+			"iconURL": "https://foe0933.github.io/altstore/icons/com.lustfrontiers-icon.png",
+			"category": "",
+			"versions": [
+				{
+					"version": "2.12.165",
+					"buildVersion": "21201650",
+					"date": "2026-10-22",
+					"size": 64941850,
+					"downloadURL": "https://www.nutaku.net/games/lust-frontiers/ipa"
+				}
+			]
 		}
 	]
 }

@@ -296,6 +296,24 @@
 					"downloadURL": "https://www.nutaku.net/games/pussy-island/ipa"
 				}
 			]
+		},
+		{
+			"name": "Slutopia",
+			"bundleIdentifier": "com.passionpanda.slutopia",
+			"developerName": "",
+			"subtitle": "",
+			"localizedDescription": "",
+			"iconURL": "https://foe0933.github.io/altstore/icons/com.passionpanda.slutopia-icon.png",
+			"category": "",
+			"versions": [
+				{
+					"version": "6.6",
+					"buildVersion": "44",
+					"date": "2026-12-04",
+					"size": 236047796,
+					"downloadURL": "https://www.nutaku.net/games/slutopia/ipa"
+				}
+			]
 		}
 	]
 }

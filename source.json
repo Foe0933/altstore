@@ -242,6 +242,24 @@
 					"downloadURL": "https://www.nutaku.net/games/amazons-vs-zombies/ipa"
 				}
 			]
+		},
+		{
+			"name": "Throne of Desire",
+			"bundleIdentifier": "com.himefun.throneofdesire.nutaku",
+			"developerName": "",
+			"subtitle": "",
+			"localizedDescription": "",
+			"iconURL": "https://foe0933.github.io/altstore/icons/com.himefun.throneofdesire.nutaku-icon.png",
+			"category": "",
+			"versions": [
+				{
+					"version": "3.3.18",
+					"buildVersion": "18",
+					"date": "2026-11-10",
+					"size": 829627107,
+					"downloadURL": "https://www.nutaku.net/games/throne-of-desire/ipa/"
+				}
+			]
 		}
 	]
 }
